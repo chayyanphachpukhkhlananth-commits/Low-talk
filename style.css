@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+:root{font-family:system-ui,-apple-system,"Noto Sans Thai",sans-serif;color:#34252b;background:#fff6f2}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#ffe4d6,#fff8f5 48%,#f4edf2)}
+button,input{font:inherit}
+button{cursor:pointer}
+.app{width:min(94%,520px);margin:auto;padding:28px 0 50px}
+.hero{text-align:center;margin-bottom:20px}
+.logo{font-size:58px;filter:drop-shadow(0 7px 8px #0001)}
+h1{margin:4px 0;font-size:34px}
+.hero p,.muted{color:#806b72}
+.panel,.chat{background:#fffffff2;border-radius:26px;padding:22px;box-shadow:0 14px 40px #5b34401a}
+label{display:block;font-weight:700;margin:4px 0 7px}
+input{width:100%;padding:14px 15px;border:2px solid #eadcdf;border-radius:15px;outline:0;background:#fff;margin-bottom:12px}
+input:focus{border-color:#c96c89}
+button{border:0;border-radius:15px;padding:14px;font-weight:800}
+.primary{width:100%;background:#b95d7b;color:#fff}
+.primary:hover{background:#a94d6c}
+.secondary{width:100%;background:#f4dce3;color:#8e3d59}
+.or{text-align:center;color:#9b858c;margin:14px 0}
+.error{color:#d24e63;text-align:center;min-height:20px}
+.hidden{display:none!important}
+.roomBox{text-align:center;background:#fff0f4;border-radius:20px;padding:16px}
+.roomBox span{display:block;color:#806b72}
+.roomBox strong{display:block;font-size:34px;letter-spacing:6px;color:#b95d7b;margin:4px 0 9px}
+.copy{background:#f6dce4;color:#8e3d59;padding:9px 13px;font-size:14px}
+.players{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 20px}
+.player{padding:10px 14px;border-radius:20px;background:#f6e1e7}
+.player.host::after{content:" 👑"}
+.gameTop{display:flex;justify-content:space-between;margin-bottom:12px}
+.pill{background:#fff;padding:9px 13px;border-radius:20px;box-shadow:0 5px 15px #0000000d}
+.turn{text-align:center;color:#806b72;margin-bottom:12px}
+.turn b{color:#b95d7b}
+.card{min-height:350px;background:linear-gradient(145deg,#fff,#fff0f4);border-radius:30px;padding:30px 24px;box-shadow:0 16px 42px #5b344024;display:flex;flex-direction:column;justify-content:space-between;text-align:center}
+.cardLabel{color:#b95d7b;font-weight:900;letter-spacing:2px}
+.question{font-size:27px;line-height:1.5;font-weight:800}
+.hint{color:#806b72;font-size:14px}
+.next{margin-top:14px}
+.chat{margin-top:20px;padding:18px}
+.chat h2{font-size:19px;margin:0 0 10px}
+.messages{height:190px;overflow-y:auto;background:#faf5f6;border-radius:15px;padding:11px}
+.message{margin:0 0 9px;word-break:break-word}
+.message b{color:#b95d7b}
+#chatForm{display:flex;gap:8px;margin-top:10px}
+#chatForm input{margin:0}
+#chatForm button{background:#b95d7b;color:#fff;width:64px;flex:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#34252b;color:#fff;padding:11px 16px;border-radius:15px;opacity:0;pointer-events:none;transition:.2s;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:430px){.app{padding-top:18px}.question{font-size:23px}.card{min-height:315px}}

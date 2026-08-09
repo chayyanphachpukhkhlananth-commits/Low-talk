@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#b95d7b">
+  <title>Low Talk 🎴</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="logo">🥔</div>
+      <h1>Low Talk</h1>
+      <p>เกมไพ่คำถาม เล่นพร้อมเพื่อนแบบเรียลไทม์</p>
+    </header>
+
+    <section id="home" class="panel">
+      <label>ชื่อของคุณ</label>
+      <input id="nameInput" maxlength="20" autocomplete="nickname" placeholder="เช่น มายด์">
+
+      <button id="createBtn" class="primary">สร้างห้อง ✨</button>
+
+      <div class="or">หรือ</div>
+
+      <label>รหัสห้อง</label>
+      <input id="roomInput" maxlength="6" autocapitalize="characters" placeholder="เช่น A7K2P9">
+
+      <button id="joinBtn" class="secondary">เข้าห้อง 🚪</button>
+      <p id="homeError" class="error"></p>
+    </section>
+
+    <section id="lobby" class="panel hidden">
+      <div class="roomBox">
+        <span>รหัสห้อง</span>
+        <strong id="roomCode">------</strong>
+        <button id="copyBtn" class="copy">คัดลอกรหัส</button>
+      </div>
+
+      <h2>ผู้เล่น <span id="playerCount"></span></h2>
+      <div id="players" class="players"></div>
+
+      <button id="startBtn" class="primary">เริ่มเกม 🃏</button>
+      <p id="lobbyMessage" class="muted"></p>
+    </section>
+
+    <section id="game" class="hidden">
+      <div class="gameTop">
+        <span class="pill">รอบ <b id="round">1</b></span>
+        <span class="pill">ห้อง <b id="gameRoomCode">------</b></span>
+      </div>
+
+      <div class="turn">ถึงตาของ <b id="currentPlayer">-</b></div>
+
+      <article class="card">
+        <div class="cardLabel">DEEP TALK</div>
+        <div id="question" class="question">...</div>
+        <div class="hint">ตอบตามจริง หรือข้ามก็ได้ 💗</div>
+      </article>
+
+      <button id="nextBtn" class="primary next">ไพ่ใบต่อไป →</button>
+
+      <section class="chat">
+        <h2>💬 แชตในห้อง</h2>
+        <div id="messages" class="messages"></div>
+        <form id="chatForm">
+          <input id="chatInput" maxlength="300" autocomplete="off" placeholder="พิมพ์ข้อความ...">
+          <button type="submit">ส่ง</button>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
